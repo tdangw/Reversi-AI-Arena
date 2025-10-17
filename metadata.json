@@ -1,0 +1,6 @@
+
+{
+  "name": "Reversi AI Arena",
+  "description": "A modern and sleek Reversi (Othello) game with AI opponents, a simulated online mode, and a shop for cosmetic upgrades. Challenge a smart AI, earn coins, and customize your game experience.",
+  "requestFramePermissions": []
+}
